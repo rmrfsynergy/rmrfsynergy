@@ -1,61 +1,81 @@
- <p align="center">
-  <img src="./assets/banner.png"
-       alt="rmrfsynergy — Less synergy. More signal."
-       width="100%" />
+
+<p align="center">
+  <img src="./assets/banner.png" alt="rmrfsynergy - Less synergy. More signal." width="100%" />
 </p>
 
-# `> rm -rf synergy`
+<h3 align="center">
+  Software Engineering | Creative Technology | Corporate Satire
+</h3>
 
-**Software Engineering | Creative Technology | Corporate Satire**
-
-Deleting buzzwords. Keeping the code.
+<p align="center">
+  <i>Deleting buzzwords. Keeping the code.</i>
+</p>
 
 ---
 
-## About
+## > whoami
 
-`rmrfsynergy` is a developer identity operating at the intersection of software engineering, technology, music, and corporate satire.
+Software engineer and creative technologist exploring the intersection
+of code, music, technology, and corporate absurdity.
 
-Interested in building reliable software, solving interesting problems, exploring unconventional ideas, and eliminating unnecessary complexity.
+Building reliable systems. Automating the mundane.
+Questioning unnecessary complexity.
 
-## Technical Interests
+## > tech_stack
 
-- Go, Python, TypeScript
+![Go](https://img.shields.io/badge/Go-0D0B14?style=for-the-badge&logo=go&logoColor=00E5FF)
+![Python](https://img.shields.io/badge/Python-0D0B14?style=for-the-badge&logo=python&logoColor=00E5FF)
+![TypeScript](https://img.shields.io/badge/TypeScript-0D0B14?style=for-the-badge&logo=typescript&logoColor=00E5FF)
+![React](https://img.shields.io/badge/React-0D0B14?style=for-the-badge&logo=react&logoColor=00E5FF)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-0D0B14?style=for-the-badge&logo=kubernetes&logoColor=FF0099)
+![Docker](https://img.shields.io/badge/Docker-0D0B14?style=for-the-badge&logo=docker&logoColor=FF0099)
+![AWS](https://img.shields.io/badge/AWS-0D0B14?style=for-the-badge&logo=amazonwebservices&logoColor=FF0099)
+![Terraform](https://img.shields.io/badge/Terraform-0D0B14?style=for-the-badge&logo=terraform&logoColor=FF0099)
+![Linux](https://img.shields.io/badge/Linux-0D0B14?style=for-the-badge&logo=linux&logoColor=00E5FF)
+![Git](https://img.shields.io/badge/Git-0D0B14?style=for-the-badge&logo=git&logoColor=FF0099)
+
+## > interests
+
 - Distributed systems and microservices
 - Cloud-native architecture
-- Kubernetes and containerization
-- Automation and developer tooling
-- Media processing and streaming technologies
-- Open-source software
-- Creative applications of artificial intelligence
+- Infrastructure and automation
+- Media processing and streaming
+- Developer tools and open-source software
+- Artificial intelligence and creative technology
+- Music and digital experimentation
 
-## Current Project
+## > active_projects
 
 ### V-B-O
 
-An independent creative project exploring the intersection of music, technology, and corporate satire.
+An independent creative project exploring the intersection
+of music, technology, and corporate satire.
 
-Originally conceived and developed by **srv1054** in 2026.
+Conceived and developed by **srv1054** in 2026.
 
 Contributing under the `rmrfsynergy` identity.
 
-## Operating Principles
+## > operating_principles
 
-- Working software over PowerPoint presentations.
-- Automation over repetitive processes.
-- Simplicity over unnecessary abstraction.
-- Collaboration over corporate theater.
-- Creativity over conformity.
-- Technical merit over organizational hierarchy.
+```text
+[OK] Working software over PowerPoint
+[OK] Automation over repetition
+[OK] Simplicity over unnecessary abstraction
+[OK] Collaboration over corporate theater
+[OK] Creativity over conformity
+[OK] Technical merit over hierarchy
+```
 
-## Philosophy
+## > connect
 
-> Less synergy. More signal.
+[![Email](https://img.shields.io/badge/Email-0D0B14?style=for-the-badge&logo=gmail&logoColor=FF0099)](mailto:rmrfsynergy@gmail.com)
 
 ---
 
-**Status:** Operational
+<p align="center">
+  <code>SYSTEM ONLINE // SYNERGY PURGED // EXIT CODE 0</code>
+</p>
 
-**Corporate buzzword cache:** Purged
-
-**Exit code:** `0`
+<p align="center">
+  <b>Less synergy. More signal.</b>
+</p>
