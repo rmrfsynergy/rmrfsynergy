@@ -1,16 +1,55 @@
-## Hi there 👋
+# `> rm -rf synergy`
 
-<!--
-**rmrfsynergy/rmrfsynergy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Engineering | Creative Technology | Corporate Satire**
 
-Here are some ideas to get you started:
+Deleting buzzwords. Keeping the code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## About
+
+`rmrfsynergy` is a developer identity operating at the intersection of software engineering, technology, music, and corporate satire.
+
+Interested in building reliable software, solving interesting problems, exploring unconventional ideas, and eliminating unnecessary complexity.
+
+## Technical Interests
+
+- Go, Python, TypeScript
+- Distributed systems and microservices
+- Cloud-native architecture
+- Kubernetes and containerization
+- Automation and developer tooling
+- Media processing and streaming technologies
+- Open-source software
+- Creative applications of artificial intelligence
+
+## Current Project
+
+### V-B-O
+
+An independent creative project exploring the intersection of music, technology, and corporate satire.
+
+Originally conceived and developed by **srv1054** in 2026.
+
+Contributing under the `rmrfsynergy` identity.
+
+## Operating Principles
+
+- Working software over PowerPoint presentations.
+- Automation over repetitive processes.
+- Simplicity over unnecessary abstraction.
+- Collaboration over corporate theater.
+- Creativity over conformity.
+- Technical merit over organizational hierarchy.
+
+## Philosophy
+
+> Less synergy. More signal.
+
+---
+
+**Status:** Operational
+
+**Corporate buzzword cache:** Purged
+
+**Exit code:** `0`
