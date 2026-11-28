@@ -1,3 +1,9 @@
+ <p align="center">
+  <img src="./assets/banner.png"
+       alt="rmrfsynergy — Less synergy. More signal."
+       width="100%" />
+</p>
+
 # `> rm -rf synergy`
 
 **Software Engineering | Creative Technology | Corporate Satire**
